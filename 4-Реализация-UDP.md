@@ -14,9 +14,15 @@
 
 Компилировал и проверял на сервере университета (компилятор gcc, операционная система FreeBSD).
 
-## Демонстрация
+## Демонстрация работы
 
 Тест проверок на клиенте:
+
+Клиент
+![Клиент](https://raw.githubusercontent.com/solopchenko/summator/master/pics/client.png)
+
+Сервер
+![Сервер](https://raw.githubusercontent.com/solopchenko/summator/master/pics/server.png)
 
 Ошибка при вводе уже существующего числа.
 ![Ошибка при вводе уже существующего числа](https://raw.githubusercontent.com/solopchenko/summator/master/pics/error_2.png)
