@@ -27,8 +27,8 @@
 Ошибка при вводе уже существующего числа.
 ![Ошибка при вводе уже существующего числа](https://raw.githubusercontent.com/solopchenko/summator/master/pics/error_2.png)
 
-Ошибка при чего-либо, отличного от целого числа.
-![Ошибка при чего-либо, отличного от целого числа](https://raw.githubusercontent.com/solopchenko/summator/master/pics/error_1.png)
+Ошибка при вводе чего-либо, отличного от целого числа.
+![Ошибка при вводе чего-либо, отличного от целого числа](https://raw.githubusercontent.com/solopchenko/summator/master/pics/error_1.png)
 
 
 ## Список источников
